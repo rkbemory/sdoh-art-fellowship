@@ -463,7 +463,7 @@ function submitApplication(e) {
     })
     .catch(err => {
       btn.disabled = false; btn.textContent = 'Submit application';
-      show(`<div class="form-error"><strong>Your application was not submitted.</strong> ${escapeHtml(err.message)} Please try again. If it keeps failing, email <a href="mailto:EmoryArt@emory.edu">EmoryArt@emory.edu</a>.</div>`);
+      show(`<div class="form-error"><strong>Your application was not submitted.</strong> ${escapeHtml(err.message)} Please try again. If it keeps failing, email <a href="mailto:jbhamil@emory.edu">jbhamil@emory.edu</a>.</div>`);
     });
 }
 
